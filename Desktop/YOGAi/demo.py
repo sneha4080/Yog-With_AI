@@ -1,6 +1,14 @@
+# def my_function():
+
+#    a = 10
+#    return b
+
+# my_function();  
+
+
 def my_function():
+    a = 10
+    b= 20
 
-   a = 10
-   return b
-
-my_function();  
+    return f
+my_function();
